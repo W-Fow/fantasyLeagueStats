@@ -1,7 +1,7 @@
 window.LEAGUE_DATA = {
   "season": 2026,
-  "completed_weeks": 10,
-  "updated": "2026-11-18 18:16",
+  "completed_weeks": 12,
+  "updated": "2026-12-03 17:03",
   "teams": [
     {
       "id": 1,
@@ -16,7 +16,9 @@ window.LEAGUE_DATA = {
         142.3,
         193.5,
         134.5,
-        144.8
+        144.8,
+        124.6,
+        162.3
       ],
       "weekly_against": [
         98.9,
@@ -28,7 +30,9 @@ window.LEAGUE_DATA = {
         109.2,
         114.6,
         103.1,
-        49.4
+        49.4,
+        105.5,
+        76.2
       ]
     },
     {
@@ -44,7 +48,9 @@ window.LEAGUE_DATA = {
         82.4,
         99.3,
         84.3,
-        99.7
+        99.7,
+        78.4,
+        108.9
       ],
       "weekly_against": [
         127.1,
@@ -56,7 +62,9 @@ window.LEAGUE_DATA = {
         73.7,
         63.3,
         96.7,
-        121.0
+        121.0,
+        83.5,
+        116.1
       ]
     },
     {
@@ -72,7 +80,9 @@ window.LEAGUE_DATA = {
         97.5,
         114.6,
         89.2,
-        123.0
+        123.0,
+        104.8,
+        82.8
       ],
       "weekly_against": [
         119.0,
@@ -84,7 +94,9 @@ window.LEAGUE_DATA = {
         116.6,
         193.5,
         100.7,
-        105.4
+        105.4,
+        91.5,
+        102.8
       ]
     },
     {
@@ -100,7 +112,9 @@ window.LEAGUE_DATA = {
         73.2,
         84.9,
         101.7,
-        105.4
+        105.4,
+        87.5,
+        112.7
       ],
       "weekly_against": [
         109.8,
@@ -112,7 +126,9 @@ window.LEAGUE_DATA = {
         63.8,
         63.5,
         76.4,
-        123.0
+        123.0,
+        84.3,
+        95.4
       ]
     },
     {
@@ -128,7 +144,9 @@ window.LEAGUE_DATA = {
         109.2,
         122.9,
         76.4,
-        78.0
+        78.0,
+        85.7,
+        116.1
       ],
       "weekly_against": [
         109.0,
@@ -140,7 +158,9 @@ window.LEAGUE_DATA = {
         142.3,
         150.3,
         101.7,
-        99.9
+        99.9,
+        120.5,
+        108.9
       ]
     },
     {
@@ -156,7 +176,9 @@ window.LEAGUE_DATA = {
         123.2,
         63.5,
         154.8,
-        121.0
+        121.0,
+        120.5,
+        102.8
       ],
       "weekly_against": [
         89.5,
@@ -168,7 +190,9 @@ window.LEAGUE_DATA = {
         113.2,
         84.9,
         96.2,
-        99.7
+        99.7,
+        85.7,
+        82.8
       ]
     },
     {
@@ -184,7 +208,9 @@ window.LEAGUE_DATA = {
         63.8,
         63.3,
         96.2,
-        99.9
+        99.9,
+        91.5,
+        115.5
       ],
       "weekly_against": [
         117.1,
@@ -196,7 +222,9 @@ window.LEAGUE_DATA = {
         73.2,
         99.3,
         154.8,
-        78.0
+        78.0,
+        104.8,
+        107.7
       ]
     },
     {
@@ -212,7 +240,9 @@ window.LEAGUE_DATA = {
         117.4,
         110.9,
         96.7,
-        121.4
+        121.4,
+        105.5,
+        125.9
       ],
       "weekly_against": [
         122.1,
@@ -224,7 +254,9 @@ window.LEAGUE_DATA = {
         72.7,
         58.5,
         84.3,
-        125.3
+        125.3,
+        124.6,
+        117.1
       ]
     },
     {
@@ -240,7 +272,9 @@ window.LEAGUE_DATA = {
         113.2,
         150.3,
         100.7,
-        145.5
+        145.5,
+        119.3,
+        117.1
       ],
       "weekly_against": [
         124.4,
@@ -252,7 +286,9 @@ window.LEAGUE_DATA = {
         123.2,
         122.9,
         89.2,
-        98.6
+        98.6,
+        88.0,
+        125.9
       ]
     },
     {
@@ -268,7 +304,9 @@ window.LEAGUE_DATA = {
         72.7,
         82.8,
         103.1,
-        98.6
+        98.6,
+        84.3,
+        107.7
       ],
       "weekly_against": [
         66.8,
@@ -280,7 +318,9 @@ window.LEAGUE_DATA = {
         117.4,
         92.0,
         134.5,
-        145.5
+        145.5,
+        87.5,
+        115.5
       ]
     },
     {
@@ -296,7 +336,9 @@ window.LEAGUE_DATA = {
         116.6,
         92.0,
         103.1,
-        125.3
+        125.3,
+        83.5,
+        76.2
       ],
       "weekly_against": [
         114.9,
@@ -308,7 +350,9 @@ window.LEAGUE_DATA = {
         97.5,
         82.8,
         80.9,
-        121.4
+        121.4,
+        78.4,
+        162.3
       ]
     },
     {
@@ -324,7 +368,9 @@ window.LEAGUE_DATA = {
         73.7,
         58.5,
         80.9,
-        49.4
+        49.4,
+        88.0,
+        95.4
       ],
       "weekly_against": [
         108.0,
@@ -336,94 +382,96 @@ window.LEAGUE_DATA = {
         82.4,
         110.9,
         103.1,
-        144.8
+        144.8,
+        119.3,
+        112.7
       ]
     }
   ],
   "standings": [
     {
       "name": "I \u2764\ufe0f Bijan Robinson",
-      "wins": 7,
+      "wins": 9,
       "losses": 3,
-      "points_for": 1262.4,
-      "points_against": 1061.5
+      "points_for": 1549.4,
+      "points_against": 1243.3
     },
     {
       "name": "Likely to Ceedees TDs",
-      "wins": 7,
+      "wins": 9,
       "losses": 3,
-      "points_for": 1125.2,
-      "points_against": 1000.2
-    },
-    {
-      "name": "Drake and Josh",
-      "wins": 7,
-      "losses": 3,
-      "points_for": 1089.6,
-      "points_against": 1029.9
+      "points_for": 1348.5,
+      "points_against": 1168.7
     },
     {
       "name": "LaPorta Potty",
-      "wins": 7,
+      "wins": 9,
       "losses": 3,
-      "points_for": 1052.7,
-      "points_against": 940.8
+      "points_for": 1252.8,
+      "points_against": 1120.5
+    },
+    {
+      "name": "Drake and Josh",
+      "wins": 8,
+      "losses": 4,
+      "points_for": 1249.3,
+      "points_against": 1270.6
     },
     {
       "name": "Big Chunangai",
-      "wins": 6,
-      "losses": 4,
-      "points_for": 1189.2,
-      "points_against": 1105.5
+      "wins": 7,
+      "losses": 5,
+      "points_for": 1425.6,
+      "points_against": 1319.5
     },
     {
       "name": "Welcome To Williamsburg",
-      "wins": 5,
-      "losses": 5,
-      "points_for": 1066.9,
-      "points_against": 1008.3
+      "wins": 6,
+      "losses": 6,
+      "points_for": 1298.3,
+      "points_against": 1250.0
     },
     {
       "name": "JetsLover67",
-      "wins": 5,
-      "losses": 5,
-      "points_for": 988.6,
-      "points_against": 1034.4
+      "wins": 6,
+      "losses": 6,
+      "points_for": 1195.6,
+      "points_against": 1246.9
     },
     {
       "name": "Full Chubb",
-      "wins": 4,
-      "losses": 6,
-      "points_for": 1055.0,
-      "points_against": 1065.8
+      "wins": 5,
+      "losses": 7,
+      "points_for": 1256.8,
+      "points_against": 1295.1
     },
     {
       "name": "Five Nights at Fantasy 3",
-      "wins": 4,
-      "losses": 6,
-      "points_for": 1003.0,
-      "points_against": 1135.3
+      "wins": 5,
+      "losses": 7,
+      "points_for": 1190.6,
+      "points_against": 1329.6
     },
     {
       "name": "I Can't Find McConkeys",
       "wins": 3,
-      "losses": 7,
-      "points_for": 974.0,
-      "points_against": 1049.5
+      "losses": 9,
+      "points_for": 1166.0,
+      "points_against": 1252.5
     },
     {
       "name": "Flirty, Purdy + Thriving",
       "wins": 3,
-      "losses": 7,
-      "points_for": 869.9,
-      "points_against": 949.6
+      "losses": 9,
+      "points_for": 1057.1,
+      "points_against": 1149.2
     },
     {
       "name": "Brown and downs ",
       "wins": 2,
-      "losses": 8,
-      "points_for": 797.0,
-      "points_against": 1092.5
+      "losses": 10,
+      "points_for": 980.4,
+      "points_against": 1324.5
     }
   ],
   "matchups": [
@@ -905,6 +953,102 @@ window.LEAGUE_DATA = {
       "home_score": 145.5,
       "away": "I Can't Find McConkeys",
       "away_score": 98.6,
+      "winner": "HOME"
+    },
+    {
+      "week": 11,
+      "home": "Drake and Josh",
+      "home_score": 83.5,
+      "away": "Flirty, Purdy + Thriving",
+      "away_score": 78.4,
+      "winner": "HOME"
+    },
+    {
+      "week": 11,
+      "home": "Likely to Ceedees TDs",
+      "home_score": 120.5,
+      "away": "Full Chubb",
+      "away_score": 85.7,
+      "winner": "HOME"
+    },
+    {
+      "week": 11,
+      "home": "Welcome To Williamsburg",
+      "home_score": 105.5,
+      "away": "I \u2764\ufe0f Bijan Robinson",
+      "away_score": 124.6,
+      "winner": "AWAY"
+    },
+    {
+      "week": 11,
+      "home": "JetsLover67",
+      "home_score": 91.5,
+      "away": "Five Nights at Fantasy 3",
+      "away_score": 104.8,
+      "winner": "AWAY"
+    },
+    {
+      "week": 11,
+      "home": "Brown and downs ",
+      "home_score": 88.0,
+      "away": "Big Chunangai",
+      "away_score": 119.3,
+      "winner": "AWAY"
+    },
+    {
+      "week": 11,
+      "home": "LaPorta Potty",
+      "home_score": 87.5,
+      "away": "I Can't Find McConkeys",
+      "away_score": 84.3,
+      "winner": "HOME"
+    },
+    {
+      "week": 12,
+      "home": "Flirty, Purdy + Thriving",
+      "home_score": 108.9,
+      "away": "Full Chubb",
+      "away_score": 116.1,
+      "winner": "AWAY"
+    },
+    {
+      "week": 12,
+      "home": "I \u2764\ufe0f Bijan Robinson",
+      "home_score": 162.3,
+      "away": "Drake and Josh",
+      "away_score": 76.2,
+      "winner": "HOME"
+    },
+    {
+      "week": 12,
+      "home": "Five Nights at Fantasy 3",
+      "home_score": 82.8,
+      "away": "Likely to Ceedees TDs",
+      "away_score": 102.8,
+      "winner": "AWAY"
+    },
+    {
+      "week": 12,
+      "home": "Big Chunangai",
+      "home_score": 117.1,
+      "away": "Welcome To Williamsburg",
+      "away_score": 125.9,
+      "winner": "AWAY"
+    },
+    {
+      "week": 12,
+      "home": "I Can't Find McConkeys",
+      "home_score": 107.7,
+      "away": "JetsLover67",
+      "away_score": 115.5,
+      "winner": "AWAY"
+    },
+    {
+      "week": 12,
+      "home": "LaPorta Potty",
+      "home_score": 112.7,
+      "away": "Brown and downs ",
+      "away_score": 95.4,
       "winner": "HOME"
     }
   ],
